@@ -1,1 +1,6 @@
-0
+__pycache__/
+*.pyc
+ashura.db
+.env
+venv/
+.venv/
